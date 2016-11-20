@@ -1,3 +1,7 @@
-Welcome to the CDV package wiki!
-
 # Introduction
+
+Welcome to the CDV package wiki! More details coming soon...
+
+# Installation
+
+`library(devtools)`
