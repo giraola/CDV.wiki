@@ -32,6 +32,7 @@ CDV needs just two inputs:
 
 # Output
 
-CDV will produce 5 output files (files are names according to the example prefix used above):
+CDV will produce 5 output files (files are named according to the example prefix used above):
 
-* **test.alignment.fasta:**
+* **test.alignment.fasta:** is the resulting alignment in fasta format after incorporating the input sequences
+* **test.markers.csv**: is a tab-delimited text file showing the presence of lineage-defining molecular markers in the input sequences
