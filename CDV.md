@@ -4,6 +4,6 @@ Welcome to the CDV package wiki! More details coming soon...
 
 # Installation
 
-`library(devtools)
+`library(devtools)`
 
-install_github('CDV')`
+`install_github('CDV')`
