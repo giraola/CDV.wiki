@@ -18,3 +18,12 @@ CDV depends on other R packages:
 - phylobase
 - seqinr
 
+# Usage
+
+CDV needs just two inputs:
+
+- A fasta or multifasta file containing the nucleotide sequences of the full-length H genes from unknown Canine Distemper virus strains
+
+- A name prefix for the output files
+
+    CDV(test.sequences='Hgenes.fasta',output.prefix='test')
