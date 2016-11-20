@@ -29,3 +29,9 @@ CDV needs just two inputs:
 ###
 
     CDV(test.sequences='Hgenes.fasta',output.prefix='test')
+
+# Output
+
+CDV will produce 5 output files (files are names according to the example prefix used above):
+
+* **test.alignment.fasta:**
