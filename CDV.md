@@ -22,9 +22,8 @@ CDV depends on other R packages:
 
 CDV needs just two inputs:
 
-- A fasta or multifasta file containing the nucleotide sequences of the full-length H genes from unknown Canine Distemper virus strains
+*  A fasta or multifasta file containing the nucleotide sequences of the full-length H genes from unknown Canine Distemper virus strains
 
-- A name prefix for the output files
+*  A name prefix for the output files
 
-
-    CDV(test.sequences='Hgenes.fasta',output.prefix='test')
+`CDV(test.sequences='Hgenes.fasta',output.prefix='test')`
