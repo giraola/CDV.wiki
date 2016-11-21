@@ -13,7 +13,7 @@ CDV depends on other R packages:
 
 - ape
 - ggtree
-- msg
+- msa
 - phangorn
 - phylobase
 - seqinr
