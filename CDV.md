@@ -9,14 +9,14 @@ CDV can be ran in any system with an installed R version.
      library(devtools) 
      install_github('CDV')
 
-CDV depends on other R packages:
+CDV depends on some functions in other R packages:
 
 - [ape](https://academic.oup.com/bioinformatics/article-abstract/20/2/289/204981/APE-Analyses-of-Phylogenetics-and-Evolution-in-R)
-- ggtree
-- msa
-- phangorn
-- phylobase
-- seqinr
+- [ggtree](http://onlinelibrary.wiley.com/doi/10.1111/2041-210X.12628/full)
+- [msa](https://bioconductor.org/packages/release/bioc/html/msa.html)
+- [phangorn](https://academic.oup.com/bioinformatics/article-lookup/doi/10.1093/bioinformatics/btq706)
+- [phylobase](https://cran.r-project.org/web/packages/phylobase/index.html)
+- [seqinr](http://ftp.uni-bayreuth.de/math/statlib/R/CRAN/doc/packages/seqinr.pdf)
 
 # Usage
 
