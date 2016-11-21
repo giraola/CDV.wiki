@@ -11,7 +11,7 @@ CDV can be ran in any system with an installed R version.
 
 CDV depends on other R packages:
 
-- ape
+- [ape](https://academic.oup.com/bioinformatics/article-abstract/20/2/289/204981/APE-Analyses-of-Phylogenetics-and-Evolution-in-R)
 - ggtree
 - msa
 - phangorn
