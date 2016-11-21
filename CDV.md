@@ -39,3 +39,7 @@ CDV will produce 5 output files (files are named according to the example prefix
 * **test.table.csv:** is a tab-delimited text file showing the assigned lineage and sub-lineage of the analysed sequences
 * **test.tree.nwk:** is the resulting phylogenetic tree in newick format after incorporating the input sequences
 * **test.tree.pdf:** is a PDF file containing the schematic representation of the new tree, highlighting lineages and the position of the input sequences
+
+# Citation
+
+The development of CDV package is part of a work aiming to re-define the criteria for classifying Canine Distemper virus strains in phylogenetic lineages. The paper will be posted soon in bioRxiv meanwhile it is peer-reviewed and  published.
